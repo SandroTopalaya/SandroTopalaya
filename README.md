@@ -9,23 +9,29 @@ Actualmente busco **prácticas preprofesionales en desarrollo de software** dond
 ### 🛠️ Stack Tecnológico
 
 **Lenguajes y Frameworks**
-![Kotlin](https://shields.io)
-![Jetpack Compose](https://shields.io)
-![Python](https://shields.io)
-![FastAPI](https://shields.io)
-![React](https://shields.io)
-![NestJS](https://shields.io)
+<p>
+  <img src="https://shields.io" alt="Kotlin" />
+  <img src="https://shields.io" alt="Jetpack Compose" />
+  <img src="https://shields.io" alt="Python" />
+  <img src="https://shields.io" alt="FastAPI" />
+  <img src="https://shields.io" alt="React" />
+  <img src="https://shields.io" alt="NestJS" />
+</p>
 
 **Bases de Datos**
-![PostgreSQL](https://shields.io)
-![Supabase](https://shields.io)
-![SQLite](https://shields.io)
+<p>
+  <img src="https://shields.io" alt="PostgreSQL" />
+  <img src="https://shields.io" alt="Supabase" />
+  <img src="https://shields.io" alt="SQLite" />
+</p>
 
 **Herramientas, Automatización y Metodologías**
-![Git](https://shields.io)
-![GitHub](https://shields.io)
-![n8n](https://shields.io)
-![Scrum](https://shields.io)
+<p>
+  <img src="https://shields.io" alt="Git" />
+  <img src="https://shields.io" alt="GitHub" />
+  <img src="https://shields.io" alt="n8n" />
+  <img src="https://shields.io" alt="Scrum" />
+</p>
 
 ---
 
