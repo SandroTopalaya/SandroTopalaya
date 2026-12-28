@@ -74,12 +74,13 @@
 ### 📊 Estadísticas de GitHub
 
 <div align="center">
-  <img height="160em" src="https://github-readme-stats.vercel.app/api?username=SandroTopalaya&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" alt="GitHub Stats" />
+  <img height="160em" src="https://github-readme-stats.vercel.app/api?username=SandroTopalaya&show_icons=true&theme=tokyonight&include_all_commits=true&hide_border=true" alt="GitHub Stats" />
   <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SandroTopalaya&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </div>
 
 ---
 
 <div align="center">
+  <img src="https://streak-stats.demolab.com?user=SandroTopalaya&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
   <sub>📫 ¿Tienes una oportunidad o quieres colaborar en un proyecto? ¡Escríbeme por <a href="https://www.linkedin.com/in/sandro-topalaya-09585832a/">LinkedIn</a> o <a href="mailto:sandrotopalaya2732@gmail.com">correo</a>!</sub>
 </div>
