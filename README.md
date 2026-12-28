@@ -69,15 +69,13 @@
 | **📱 App de Gestión de Citas Médicas** | Aplicación móvil nativa Android enfocada en optimizar la reserva, reprogramación y administración de citas médicas con una interfaz moderna. | `Kotlin` `Jetpack Compose` `SQLite` |
 | **📊 Plataforma de Monitoreo y Análisis** | Sistema web diseñado para la visualización, seguimiento y consolidación de métricas operativas en tiempo real. | `React` `FastAPI` `PostgreSQL` |
 
-*(Puedes convertir el nombre de cada proyecto en un enlace `[Nombre](URL_DEL_REPO)` cuando los tengas publicados).*
-
 ---
 
 ### 📊 Estadísticas de GitHub
 
 <div align="center">
-  <img height="160em" src="https://github-readme-stats.vercel.app/api?username=TU_USUARIO&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" alt="GitHub Stats" />
-  <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TU_USUARIO&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img height="160em" src="https://github-readme-stats.vercel.app/api?username=SandroTopalaya&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" alt="GitHub Stats" />
+  <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SandroTopalaya&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </div>
 
 ---
