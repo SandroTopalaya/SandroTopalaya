@@ -65,7 +65,7 @@
 
 | Proyecto | Descripción | Tecnologías |
 | :--- | :--- | :--- |
-| **📦 Sistema de Inventario (`inventario-copar`)** | Aplicación web *mobile-first* para el control de stock en tiempo real, registro de movimientos (Kardex), filtros avanzados, exportación de reportes (`.xlsx` / `.txt`) y gestión de roles. | `Next.js` `TypeScript` `Tailwind CSS` `Supabase` |
+| **📦 Sistema de Inventario** | Aplicación web *mobile-first* para el control de stock en tiempo real, registro de movimientos (Kardex), filtros avanzados, exportación de reportes (`.xlsx` / `.txt`) y gestión de roles. | `Next.js` `TypeScript` `Tailwind CSS` `Supabase` |
 | **📱 App de Gestión de Citas Médicas** | Aplicación móvil nativa Android enfocada en optimizar la reserva, reprogramación y administración de citas médicas con una interfaz moderna. | `Kotlin` `Jetpack Compose` `SQLite` |
 | **📊 Plataforma de Monitoreo y Análisis** | Sistema web diseñado para la visualización, seguimiento y consolidación de métricas operativas en tiempo real. | `React` `FastAPI` `PostgreSQL` |
 
