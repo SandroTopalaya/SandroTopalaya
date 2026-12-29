@@ -69,6 +69,8 @@
 | **📱 App de Gestión de Citas Médicas** | Aplicación móvil nativa Android enfocada en optimizar la reserva, reprogramación y administración de citas médicas con una interfaz moderna. | `Kotlin` `Jetpack Compose` `SQLite` |
 | **📊 Plataforma de Monitoreo y Análisis** | Sistema web diseñado para la visualización, seguimiento y consolidación de métricas operativas en tiempo real. | `React` `FastAPI` `PostgreSQL` |
 
+**En progreso**
+
 ---
 
 ### 📊 Estadísticas de GitHub
